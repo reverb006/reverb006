@@ -2,14 +2,14 @@
 
 # REVERB006
 
-### Smart Contract Security Researcher | Solidity Developer
+### Cybersecurity Graduate | Smart Contract Security Researcher
 
 **Breaking assumptions. Finding vulnerabilities. Securing Web3.**
 
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-reverb006-181717?style=for-the-badge&logo=github)](https://github.com/reverb006)
-[![Focus](https://img.shields.io/badge/Focus-Smart%20Contract%20Security-red?style=for-the-badge)](#)
+[![Focus](https://img.shields.io/badge/Focus-Web3%20Security-red?style=for-the-badge)](#)
 [![Blockchain](https://img.shields.io/badge/Blockchain-Ethereum-627EEA?style=for-the-badge&logo=ethereum&logoColor=white)](#)
 
 </div>
@@ -18,13 +18,15 @@
 
 ## `$ whoami`
 
-I'm a cybersecurity graduate focused on **Web3 security research and smart contract auditing**.
+I'm a cybersecurity graduate with **First-Class Honours from Wrexham University, UK**, currently specializing in Web3 security research and smart contract auditing.
 
 I've spent over a year developing my Solidity and smart contract security skills through hands-on development, CTF challenges, independent research, and shadow auditing.
 
-I enjoy understanding how protocols work under the hood, identifying security weaknesses, and investigating how vulnerabilities can be exploited.
+My cybersecurity background also includes Web2 security concepts, and I'm currently preparing for the **Certified Ethical Hacker (CEH)** certification.
 
-My goal is to become a skilled smart contract security researcher and contribute to making decentralized systems safer.
+I enjoy understanding how systems work under the hood, identifying security weaknesses, and investigating how vulnerabilities can be exploited.
+
+My goal is to become a skilled security researcher and contribute to making both traditional and decentralized systems safer.
 
 ---
 
@@ -39,7 +41,8 @@ My goal is to become a skilled smart contract security researcher and contribute
 | Security Research | Vulnerability Analysis, Exploit Development, PoCs |
 | Testing | Unit Testing, Fuzz Testing, Invariant Testing |
 | Formal Verification | Halmos, Certora (Learning) |
-| Blockchain | Ethereum, EVM-compatible chains |
+| Web3 | Ethereum, EVM-compatible chains |
+| Web2 Security | Cybersecurity Fundamentals, Ethical Hacking (CEH Preparation) |
 
 ---
 
@@ -61,35 +64,73 @@ My primary research interests include:
 
 ## `$ featured_work`
 
-### Damn Vulnerable DeFi
-Hands-on exploitation of vulnerable DeFi protocols using Foundry.
+### Web3 Security Research
+
+**Damn Vulnerable DeFi**
+
+Hands-on exploitation of vulnerable DeFi protocols using Foundry, including vulnerability analysis, root cause explanations, exploit PoCs, and mitigation strategies.
 
 [→ Explore Repository](https://github.com/reverb006/Damn_Vulnerable_Defi_V4-Most-Up-to-Date-Solutions-)
 
-### Ethernaut
-Solving Ethereum smart contract security challenges and documenting vulnerability mechanics.
+**Ethernaut**
+
+Solving Ethereum smart contract security challenges and documenting vulnerability mechanics and exploitation techniques.
 
 [→ Explore Repository](https://github.com/reverb006)
 
-### Yul & EVM Internals
+**Yul & EVM Internals**
+
 Exploring low-level EVM execution, Yul, inline assembly, and smart contract internals.
 
 [→ Explore Repository](https://github.com/reverb006)
 
-### Independent Shadow Audits
+**Independent Shadow Audits**
+
 Currently working on independent reviews of real-world Solidity protocol codebases, focusing on vulnerability identification, root cause analysis, and proof-of-concept development.
 
-**Audit reports coming soon.**
+---
+
+### Web2 Security & Academic Projects
+
+**QR Guardian – Final Year Project**
+
+My undergraduate final-year project, developed as part of my Cybersecurity degree at Wrexham University.
+
+[→ Explore QR Guardian](https://github.com/SK-Ranasinghe/QR-Guardian)
+
+**Other Web2 Projects & Academic Work**
+
+My secondary GitHub account contains additional cybersecurity projects, academic work, and Web2-related development.
+
+[→ Visit SK-Ranasinghe GitHub](https://github.com/SK-Ranasinghe)
+
+---
+
+## `$ education_and_certifications`
+
+**Education**
+
+- BSc (Hons) Cyber Security – First-Class Honours
+- Wrexham University, United Kingdom
+
+**Currently Learning**
+
+- Certified Ethical Hacker (CEH) – Preparing for certification examination
+- Advanced Smart Contract Security
+- Fuzzing & Invariant Testing
+- Formal Verification with Halmos and Certora
+- EVM Internals and Low-Level Execution
 
 ---
 
 ## `$ currently_learning`
 
 - Advanced smart contract auditing techniques
-- Fuzzing and invariant testing
-- Formal verification with Halmos and Certora
-- EVM internals and low-level execution
 - Real-world DeFi protocol security
+- Fuzzing and invariant testing
+- Formal verification
+- EVM internals and low-level execution
+- Web2 penetration testing and ethical hacking
 
 ---
 
@@ -111,6 +152,6 @@ Smart Contract Security Internships · Junior Security Researcher Roles · Web3 
 
 **Let's build a safer Web3.**
 
-[GitHub](https://github.com/reverb006)
+[GitHub](https://github.com/reverb006) · [Web2 Projects](https://github.com/SK-Ranasinghe)
 
 </div>
